@@ -28,8 +28,8 @@ coverage.py 的 `fail_under` 只有全局一个。`CoverageConfig` 里能查到�
 
 ## 安装
 
-    pip install perfile-gate        # 发布后
-    pip install -e .                # 本地开发
+    pip install -e .                # 本地开发（PyPI 暂未发布）
+    pip install git+https://github.com/lefan17/perfile-gate.git   # 直接从 GitHub 安装
 
 零第三方依赖，Python ≥ 3.11（用到标准库 `tomllib`）。
 
